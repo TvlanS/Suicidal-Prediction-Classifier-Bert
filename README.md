@@ -116,10 +116,8 @@ The fine-tuned model achieves:
 ## Screenshots
 
 ### Demo Interface
-![Demo Screenshot 1](Sample_Img/Demo_Screenshots/1.jpg)
+![Demo Screenshot 1](https://github.com/TvlanS/Suicidal-Prediction-Classifier-Bert/blob/1078f93ed5f6cf411ec6a5d3cab8a73164ab146f/Sample_Img/5.jpeg)
 
-### Token Importance Visualization
-![Demo Screenshot 2](Sample_Img/Demo_Screenshots/2.jpeg)
 
 ## Project Structure
 
